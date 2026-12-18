@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muthumani — Senior Video Editor &amp; Graphic Designer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#0E0D0B',
+            charcoal: '#171512',
+            walnut: '#3B2B20',
+            oak: '#8C6849',
+            amberGlow: '#E6A147',
+            paper: '#F4EFE8',
+            stoneLine: 'rgba(255, 255, 255, 0.08)',
+          },
+          backgroundImage: {
+            'wood-grain': 'repeating-linear-gradient(108deg, rgba(140,104,73,0.08) 0px, rgba(140,104,73,0.08) 1px, transparent 1px, transparent 14px), radial-gradient(circle at 80% 10%, rgba(230,161,71,0.12), transparent 45%)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0E0D0B;
+      color: #F4EFE8;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .wood-panel {
+      background:
+        linear-gradient(145deg, rgba(59, 43, 32, 0.35), rgba(23, 21, 18, 0.92)),
+        repeating-linear-gradient(
+          92deg,
+          rgba(230, 161, 71, 0.025) 0px,
+          rgba(230, 161, 71, 0.025) 2px,
+          transparent 2px,
+          transparent 18px
+        );
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(12px);
+    }
+    .wood-panel-light {
+      background:
+        linear-gradient(160deg, rgba(244, 239, 232, 0.98), rgba(234, 226, 214, 0.96)),
+        repeating-linear-gradient(
+          95deg,
+          rgba(59, 43, 32, 0.03) 0px,
+          rgba(59, 43, 32, 0.03) 1px,
+          transparent 1px,
+          transparent 16px
+        );
+    }
+    .hairline {
+      border-color: rgba(255, 255, 255, 0.09);
+    }
+    .timecode-dot {
+      animation: pulseDot 2s infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+  </style>
+</head>
+<body class="bg-obsidian bg-wood-grain antialiased selection:bg-amberGlow selection:text-obsidian">
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-[2px] bg-amberGlow z-50 transition-all duration-75" style="width: 0%;"></div>
+
+  <!-- Minimal Sticky Header -->
+  <header class="sticky top-0 z-40 border-b hairline bg-obsidian/80 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-lg border border-amberGlow/40 bg-walnut/50 flex items-center justify-center font-display font-bold text-sm tracking-wider text-amberGlow group-hover:bg-amberGlow group-hover:text-obsidian transition-colors">
+          MP
+        </div>
+        <div class="hidden sm:block">
+          <p class="font-display text-sm font-semibold tracking-wide leading-none">MUTHUMANI</p>
+          <p class="font-mono text-[10px] text-neutral-400 tracking-widest mt-1">EDITOR // DESIGNER // ANIMATOR</p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-widest text-neutral-300">
+        <a href="#work" class="hover:text-amberGlow transition-colors">Work</a>
+        <a href="#capabilities" class="hover:text-amberGlow transition-colors">Capabilities</a>
+        <a href="#software" class="hover:text-amberGlow transition-colors">Pipeline</a>
+        <a href="#philosophy" class="hover:text-amberGlow transition-colors">Philosophy</a>
+        <a href="#contact" class="hover:text-amberGlow transition-colors">Contact</a>
+      </nav>
+
+      <a href="#contact" class="px-4 py-2 rounded-full bg-paper text-obsidian text-xs font-display font-semibold tracking-wide hover:bg-amberGlow transition-colors">
+        Hire / Collaborate
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b hairline">
+    <div class="max-w-7xl mx-auto px-6 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-7 space-y-7">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-amberGlow/30 bg-walnut/30 font-mono text-[11px] uppercase tracking-widest text-amberGlow">
+          <span class="w-2 h-2 rounded-full bg-amberGlow timecode-dot"></span>
+          Available for Full-Time &amp; Freelance • 06 YRS EXP
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-6xl lg:text-[64px] font-semibold leading-[1.03] tracking-tight">
+          Frames with <span class="font-serif italic font-normal text-amberGlow">precision.</span><br />
+          Designs that stay.
+        </h1>
+
+        <p class="text-neutral-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+          Hi, I’m <strong class="text-paper font-semibold">Muthumani</strong>, a passionate Video Editor and Graphic Designer with <strong class="text-paper font-semibold">6 years of experience</strong> in creating engaging visual content, professional video edits, graphic designs, and high-quality animations. I specialize in transforming creative ideas into visually appealing content through professional editing, motion graphics, animation, and graphic design.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#work" class="px-6 py-3.5 rounded-full bg-amberGlow text-obsidian font-display text-sm font-semibold tracking-wide hover:brightness-110 transition-all shadow-lg shadow-amberGlow/10">
+            Explore Showreel &amp; Work
+          </a>
+          <a href="#contact" class="px-6 py-3.5 rounded-full border border-white/20 text-paper font-display text-sm font-medium hover:border-amberGlow hover:text-amberGlow transition-colors">
+            Let’s Create Together
+          </a>
+        </div>
+
+        <!-- Precision Metadata Row -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t hairline max-w-lg font-mono">
+          <div>
+            <p class="text-2xl font-display font-semibold text-paper">6+ YRS</p>
+            <p class="text-[11px] text-neutral-400 uppercase tracking-wider mt-1">Industry Craft</p>
+          </div>
+          <div>
+            <p class="text-2xl font-display font-semibold text-amberGlow">4.0 / 5</p>
+            <p class="text-[11px] text-neutral-400 uppercase tracking-wider mt-1">Quality Index</p>
+          </div>
+          <div>
+            <p class="text-2xl font-display font-semibold text-paper">2D &amp; 3D</p>
+            <p class="text-[11px] text-neutral-400 uppercase tracking-wider mt-1">Motion &amp; VFX</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Studio Portrait Showcase Card -->
+      <div class="lg:col-span-5">
+        <div class="wood-panel rounded-3xl p-4 sm:p-5 relative shadow-2xl shadow-black/60">
+          <div class="flex items-center justify-between font-mono text-[10px] text-neutral-400 uppercase tracking-widest mb-3 px-1">
+            <span>TC // 00:06:00:24</span>
+            <span class="text-amberGlow">STUDIO_PORTRAIT.PNG</span>
+          </div>
+          <div class="relative rounded-2xl overflow-hidden border border-white/10 aspect-square bg-charcoal group">
+            <!-- Place your studio portrait image in the same folder as this HTML file -->
+            <img
+              src="Cinematic Creative Studio Portrait.png"
+              alt="Muthumani — Senior Video Editor and Graphic Designer in studio"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-walnut/60 to-obsidian">
+              <div class="w-16 h-16 rounded-2xl border border-amberGlow/40 flex items-center justify-center font-display text-2xl text-amberGlow mb-4">M</div>
+              <p class="font-display text-lg font-semibold">Muthumani</p>
+              <p class="text-xs text-neutral-400 mt-1 max-w-xs">
+                Place <code class="text-amberGlow">Cinematic Creative Studio Portrait.png</code> in the same folder as this HTML file to display your studio portrait here.
+              </p>
+            </div>
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-obsidian/95 via-obsidian/40 to-transparent p-5 flex items-end justify-between">
+              <div>
+                <p class="font-display text-lg font-semibold leading-tight">Muthumani</p>
+                <p class="font-mono text-[11px] text-amberGlow mt-0.5">Senior Video Editor • Graphic Designer</p>
+              </div>
+              <button onclick="openModal('showreel')" class="w-11 h-11 rounded-full bg-amberGlow text-obsidian flex items-center justify-center hover:scale-110 transition-transform" aria-label="Open Showreel Preview">
+                <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between font-mono text-[10px] text-neutral-500 mt-3 px-1">
+            <span>ADOBE CC PIPELINE</span>
+            <span>4K • 60FPS READY</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy & Quality Index Band (Light Editorial Wood-Paper Contrast) -->
+  <section id="philosophy" class="wood-panel-light text-obsidian border-b border-walnut/15">
+    <div class="max-w-7xl mx-auto px-6 py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-7 space-y-5">
+          <p class="font-mono text-xs uppercase tracking-widest text-walnut/70">01 // Creative Philosophy</p>
+          <blockquote class="font-serif italic text-3xl sm:text-5xl leading-[1.15] text-obsidian">
+            “Every frame tells a story, every design creates an impression, and every animation brings an idea to life.”
+          </blockquote>
+          <p class="text-sm sm:text-base text-walnut/80 max-w-xl leading-relaxed pt-2">
+            I have additional expertise in 2D and 3D animation, motion graphics, and creative visual effects. I enjoy creating engaging animations and bringing static designs to life through professional animation techniques.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 bg-white/75 border border-walnut/15 rounded-3xl p-7 shadow-sm">
+          <div class="flex items-center justify-between border-b border-walnut/10 pb-4 mb-5">
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-widest text-walnut/60">Work Quality Index</p>
+              <p class="font-display text-2xl font-bold text-obsidian mt-1">4 / 5 Rating</p>
+            </div>
+            <div class="flex gap-1 text-amber-600">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span class="text-walnut/25">★</span>
+            </div>
+          </div>
+          <p class="font-mono text-[11px] uppercase tracking-widest text-walnut/60 mb-3">Core Execution Pillars</p>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-obsidian">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>High-quality output</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Creative thinking</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Professional execution</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Attention to detail</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Consistent delivery</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>Client satisfaction</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Matrix -->
+  <section id="capabilities" class="border-b hairline">
+    <div class="max-w-7xl mx-auto px-6 py-20 lg:py-24">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-amberGlow mb-2">02 // Capabilities Matrix</p>
+          <h2 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight">Craft across motion &amp; design.</h2>
+        </div>
+        <div class="flex gap-2 p-1 rounded-full border hairline bg-charcoal w-fit">
+          <button onclick="switchTab('video')" id="tab-video" class="px-5 py-2 rounded-full text-xs font-display font-semibold bg-amberGlow text-obsidian transition-all">
+            Video &amp; Animation
+          </button>
+          <button onclick="switchTab('design')" id="tab-design" class="px-5 py-2 rounded-full text-xs font-display font-semibold text-neutral-300 hover:text-paper transition-all">
+            Graphic Design
+          </button>
+        </div>
+      </div>
+
+      <!-- Video Editing & Animation Tab -->
+      <div id="panel-video" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">01</span><h3 class="font-display text-lg font-semibold mt-2">Professional Video Editing</h3><p class="text-xs text-neutral-400 mt-1">Narrative pacing, clean cuts, color balance, and audio sync.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">02</span><h3 class="font-display text-lg font-semibold mt-2">Social Media Reels Editing</h3><p class="text-xs text-neutral-400 mt-1">High-retention vertical cuts built for Instagram Reels &amp; Shorts.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">03</span><h3 class="font-display text-lg font-semibold mt-2">Promotional &amp; Advertisement Videos</h3><p class="text-xs text-neutral-400 mt-1">Conversion-focused commercial spots and campaign edits.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">04</span><h3 class="font-display text-lg font-semibold mt-2">2D Animation</h3><p class="text-xs text-neutral-400 mt-1">Smooth vector motion, kinetic explainers, and character elements.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">05</span><h3 class="font-display text-lg font-semibold mt-2">3D Animation</h3><p class="text-xs text-neutral-400 mt-1">Depth-driven product reveals, stylized scenes, and 3D typography.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">06</span><h3 class="font-display text-lg font-semibold mt-2">Motion Graphics</h3><p class="text-xs text-neutral-400 mt-1">Dynamic titles, lower thirds, UI overlays, and broadcast packaging.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">07</span><h3 class="font-display text-lg font-semibold mt-2">Visual Effects (VFX)</h3><p class="text-xs text-neutral-400 mt-1">Compositing, cleanups, tracking, and stylized visual enhancements.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">08</span><h3 class="font-display text-lg font-semibold mt-2">Cinematic Video Editing</h3><p class="text-xs text-neutral-400 mt-1">Atmospheric storytelling, filmic grading, and sound design.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">09</span><h3 class="font-display text-lg font-semibold mt-2">Creative Transitions &amp; Effects</h3><p class="text-xs text-neutral-400 mt-1">Custom whip pans, match cuts, speed ramps, and seamless blends.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">10</span><h3 class="font-display text-lg font-semibold mt-2">Product Promotional Videos</h3><p class="text-xs text-neutral-400 mt-1">Launch films spotlighting features, textures, and calls to action.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">11</span><h3 class="font-display text-lg font-semibold mt-2">Brand Promotional Videos</h3><p class="text-xs text-neutral-400 mt-1">Identity-driven visual stories that elevate brand authority.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">12</span><h3 class="font-display text-lg font-semibold mt-2">YouTube Video Editing</h3><p class="text-xs text-neutral-400 mt-1">Long-form retention editing, B-roll layering, and chapter graphics.</p></div>
+      </div>
+
+      <!-- Graphic Design Tab -->
+      <div id="panel-design" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">01</span><h3 class="font-display text-lg font-semibold mt-2">Social Media Creative Designs</h3><p class="text-xs text-neutral-400 mt-1">Scroll-stopping visuals tailored for brand feeds and campaigns.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">02</span><h3 class="font-display text-lg font-semibold mt-2">Instagram Post &amp; Story Designs</h3><p class="text-xs text-neutral-400 mt-1">Cohesive carousels, static posts, and 9:16 story templates.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">03</span><h3 class="font-display text-lg font-semibold mt-2">Banner Design</h3><p class="text-xs text-neutral-400 mt-1">High-impact web headers, event backdrops, and ad banners.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">04</span><h3 class="font-display text-lg font-semibold mt-2">Poster Design</h3><p class="text-xs text-neutral-400 mt-1">Bold print and digital posters with strong visual hierarchy.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">05</span><h3 class="font-display text-lg font-semibold mt-2">Advertisement Creatives</h3><p class="text-xs text-neutral-400 mt-1">Performance-ready visuals built for paid social and display.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">06</span><h3 class="font-display text-lg font-semibold mt-2">Branding &amp; Promotional Designs</h3><p class="text-xs text-neutral-400 mt-1">Unified promotional kits that maintain consistent brand identity.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">07</span><h3 class="font-display text-lg font-semibold mt-2">Photoshop Manipulation</h3><p class="text-xs text-neutral-400 mt-1">Seamless compositing, retouching, and surreal visual concepts.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">08</span><h3 class="font-display text-lg font-semibold mt-2">Creative Typography</h3><p class="text-xs text-neutral-400 mt-1">Custom lettering, bold headline treatments, and 3D text effects.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors"><span class="font-mono text-[10px] text-amberGlow">09</span><h3 class="font-display text-lg font-semibold mt-2">Digital Marketing Creatives</h3><p class="text-xs text-neutral-400 mt-1">Campaign assets designed for clicks, clarity, and conversion.</p></div>
+        <div class="wood-panel rounded-2xl p-6 hover:border-amberGlow/40 transition-colors sm:col-span-2 lg:col-span-3"><span class="font-mono text-[10px] text-amberGlow">10</span><h3 class="font-display text-lg font-semibold mt-2">Custom Graphic Designs</h3><p class="text-xs text-neutral-400 mt-1">Tailored visual assets crafted from scratch for unique brand briefs and creative collaborations.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Software Stack -->
+  <section id="software" class="border-b hairline bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-6 py-20">
+      <p class="font-mono text-xs uppercase tracking-widest text-amberGlow mb-2">03 // Software Pipeline</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight mb-10">Adobe Creative Cloud</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div class="wood-panel rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+          <div class="w-11 h-11 rounded-xl bg-[#00005B] border border-[#9999FF]/50 flex items-center justify-center font-display font-bold text-[#9999FF]">Pr</div>
+          <h3 class="font-display font-semibold mt-4">Premiere Pro</h3>
+          <p class="text-xs text-neutral-400 mt-1">Cinematic editing &amp; reels</p>
+        </div>
+        <div class="wood-panel rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+          <div class="w-11 h-11 rounded-xl bg-[#00005B] border border-[#9999FF]/50 flex items-center justify-center font-display font-bold text-[#9999FF]">Ae</div>
+          <h3 class="font-display font-semibold mt-4">After Effects</h3>
+          <p class="text-xs text-neutral-400 mt-1">Motion, 2D/3D &amp; VFX</p>
+        </div>
+        <div class="wood-panel rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+          <div class="w-11 h-11 rounded-xl bg-[#001E36] border border-[#31A8FF]/50 flex items-center justify-center font-display font-bold text-[#31A8FF]">Ps</div>
+          <h3 class="font-display font-semibold mt-4">Photoshop</h3>
+          <p class="text-xs text-neutral-400 mt-1">Manipulation &amp; posters</p>
+        </div>
+        <div class="wood-panel rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+          <div class="w-11 h-11 rounded-xl bg-[#330000] border border-[#FF9A00]/50 flex items-center justify-center font-display font-bold text-[#FF9A00]">Ai</div>
+          <h3 class="font-display font-semibold mt-4">Illustrator</h3>
+          <p class="text-xs text-neutral-400 mt-1">Vectors &amp; typography</p>
+        </div>
+        <div class="wood-panel rounded-2xl p-6 hover:-translate-y-1 transition-transform">
+          <div class="w-11 h-11 rounded-xl bg-walnut/60 border border-amberGlow/40 flex items-center justify-center font-display font-bold text-amberGlow">Cc</div>
+          <h3 class="font-display font-semibold mt-4">Creative Cloud</h3>
+          <p class="text-xs text-neutral-400 mt-1">Supporting suite tools</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Work Showcase -->
+  <section id="work" class="border-b hairline">
+    <div class="max-w-7xl mx-auto px-6 py-20 lg:py-24">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-amberGlow mb-2">04 // Selected Works</p>
+          <h2 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight">Featured edits &amp; visuals.</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 font-mono text-xs">
+          <button onclick="filterWork('all', this)" class="work-filter px-4 py-2 rounded-full bg-paper text-obsidian font-semibold">All</button>
+          <button onclick="filterWork('video', this)" class="work-filter px-4 py-2 rounded-full border hairline text-neutral-300 hover:border-amberGlow">Video &amp; Reels</button>
+          <button onclick="filterWork('motion', this)" class="work-filter px-4 py-2 rounded-full border hairline text-neutral-300 hover:border-amberGlow">2D/3D &amp; VFX</button>
+          <button onclick="filterWork('design', this)" class="work-filter px-4 py-2 rounded-full border hairline text-neutral-300 hover:border-amberGlow">Graphic Design</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article data-cat="video" onclick="openModal('brand-film')" class="work-card wood-panel rounded-2xl p-4 cursor-pointer group hover:border-amberGlow/40 transition-all">
+          <div class="aspect-[16/10] rounded-xl bg-gradient-to-br from-walnut via-charcoal to-obsidian border border-white/10 p-5 flex flex-col justify-between">
+            <span class="font-mono text-[10px] text-amberGlow uppercase tracking-widest">Brand Promo • 01:15</span>
+            <p class="font-display text-xl font-semibold group-hover:text-amberGlow transition-colors">Cinematic Brand Launch Film</p>
+          </div>
+          <div class="flex items-center justify-between mt-4 px-1">
+            <span class="text-xs text-neutral-400">Premiere Pro • After Effects</span>
+            <span class="font-mono text-[11px] text-amberGlow">View →</span>
+          </div>
+        </article>
+
+        <article data-cat="video" onclick="openModal('reels')" class="work-card wood-panel rounded-2xl p-4 cursor-pointer group hover:border-amberGlow/40 transition-all">
+          <div class="aspect-[16/10] rounded-xl bg-gradient-to-br from-[#2B2018] via-obsidian to-[#1B2430] border border-white/10 p-5 flex flex-col justify-between">
+            <span class="font-mono text-[10px] text-amberGlow uppercase tracking-widest">Social Media Reels • 9:16</span>
+            <p class="font-display text-xl font-semibold group-hover:text-amberGlow transition-colors">High-Retention Reels Series</p>
+          </div>
+          <div class="flex items-center justify-between mt-4 px-1">
+            <span class="text-xs text-neutral-400">Speed Ramps • Transitions</span>
+            <span class="font-mono text-[11px] text-amberGlow">View →</span>
+          </div>
+        </article>
+
+        <article data-cat="motion" onclick="openModal('motion-3d')" class="work-card wood-panel rounded-2xl p-4 cursor-pointer group hover:border-amberGlow/40 transition-all">
+          <div class="aspect-[16/10] rounded-xl bg-gradient-to-br from-[#1C1917] via-walnut/40 to-obsidian border border-white/10 p-5 flex flex-col justify-between">
+            <span class="font-mono text-[10px] text-amberGlow uppercase tracking-widest">3D &amp; VFX • Product Ad</span>
+            <p class="font-display text-xl font-semibold group-hover:text-amberGlow transition-colors">3D Product Reveal Animation</p>
+          </div>
+          <div class="flex items-center justify-between mt-4 px-1">
+            <span class="text-xs text-neutral-400">After Effects • VFX</span>
+            <span class="font-mono text-[11px] text-amberGlow">View →</span>
+          </div>
+        </article>
+
+        <article data-cat="design" onclick="openModal('posters')" class="work-card wood-panel rounded-2xl p-4 cursor-pointer group hover:border-amberGlow/40 transition-all">
+          <div class="aspect-[16/10] rounded-xl bg-gradient-to-br from-[#3B2B20] via-[#171512] to-[#0E0D0B] border border-white/10 p-5 flex flex-col justify-between">
+            <span class="font-mono text-[10px] text-amberGlow uppercase tracking-widest">Graphic Design • Campaign</span>
+            <p class="font-display text-xl font-semibold group-hover:text-amberGlow transition-colors">Promotional Posters &amp; Banners</p>
+          </div>
+          <div class="flex items-center justify-between mt-4 px-1">
+            <span class="text-xs text-neutral-400">Photoshop • Illustrator</span>
+            <span class="font-mono text-[11px] text-amberGlow">View →</span>
+          </div>
+        </article>
+
+        <article data-cat="design" onclick="openModal('manipulation')" class="work-card wood-panel rounded-2xl p-4 cursor-pointer group hover:border-amberGlow/40 transition-all">
+          <div class="aspect-[16/10] rounded-xl bg-gradient-to-br from-[#2A1D16] via-[#191614] to-[#12161E] border border-white/10 p-5 flex flex-col justify-between">
+            <span class="font-mono text-[10px] text-amberGlow uppercase tracking-widest">Compositing • Typography</span>
+            <p class="font-display text-xl font-semibold group-hover:text-amberGlow transition-colors">Photoshop Manipulation &amp; Type</p>
+          </div>
+          <div class="flex items-center justify-between mt-4 px-1">
+            <span class="text-xs text-neutral-400">Photoshop • Custom Type</span>
+            <span class="font-mono text-[11px] text-amberGlow">View →</span>
+          </div>
+        </article>
+
+        <article data-cat="motion" onclick="openModal('motion-2d')" class="work-card wood-panel rounded-2xl p-4 cursor-pointer group hover:border-amberGlow/40 transition-all">
+          <div class="aspect-[16/10] rounded-xl bg-gradient-to-br from-[#1A1612] via-[#2C2017] to-[#0E0D0B] border border-white/10 p-5 flex flex-col justify-between">
+            <span class="font-mono text-[10px] text-amberGlow uppercase tracking-widest">2D Motion Graphics</span>
+            <p class="font-display text-xl font-semibold group-hover:text-amberGlow transition-colors">Animated Social &amp; Brand Pack</p>
+          </div>
+          <div class="flex items-center justify-between mt-4 px-1">
+            <span class="text-xs text-neutral-400">After Effects • Illustrator</span>
+            <span class="font-mono text-[11px] text-amberGlow">View →</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Hiring Section -->
+  <section id="contact" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="wood-panel rounded-3xl p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-6 space-y-6">
+          <p class="font-mono text-xs uppercase tracking-widest text-amberGlow">05 // Contact &amp; Hiring</p>
+          <h2 class="font-display text-3xl sm:text-5xl font-semibold leading-tight tracking-tight">
+            Let’s Create Something <span class="font-serif italic font-normal text-amberGlow">Extraordinary!</span>
+          </h2>
+          <p class="text-neutral-300 leading-relaxed max-w-md">
+            Available for professional opportunities, freelance projects, creative collaborations, and full-time positions.
+          </p>
+          <div class="pt-4 border-t hairline space-y-1">
+            <p class="font-display text-lg font-semibold">Muthumani</p>
+            <p class="font-mono text-xs text-amberGlow">Senior Video Editor | Graphic Designer | 2D &amp; 3D Animator</p>
+            <p class="text-xs text-neutral-400 pt-1">6 Years of Professional Experience</p>
+          </div>
+        </div>
+
+        <form onsubmit="handleInquiry(event)" class="lg:col-span-6 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="text" required placeholder="Your Name" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/70 border hairline text-sm focus:outline-none focus:border-amberGlow transition-colors" />
+            <input type="email" required placeholder="Your Email" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/70 border hairline text-sm focus:outline-none focus:border-amberGlow transition-colors" />
+          </div>
+          <select class="w-full px-4 py-3.5 rounded-xl bg-obsidian/70 border hairline text-sm text-neutral-300 focus:outline-none focus:border-amberGlow transition-colors">
+            <option>Project Type — Video Editing / Reels</option>
+            <option>Project Type — 2D / 3D Animation &amp; VFX</option>
+            <option>Project Type — Graphic Design / Branding</option>
+            <option>Project Type — Full-Time Position</option>
+            <option>Project Type — Creative Collaboration</option>
+          </select>
+          <textarea rows="4" required placeholder="Tell me about your project, timeline, or role..." class="w-full px-4 py-3.5 rounded-xl bg-obsidian/70 border hairline text-sm focus:outline-none focus:border-amberGlow transition-colors resize-none"></textarea>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-amberGlow text-obsidian font-display font-semibold text-sm tracking-wide hover:brightness-110 transition-all">
+            Send Inquiry
+          </button>
+          <p id="form-status" class="hidden font-mono text-xs text-amberGlow text-center pt-2">
+            Thanks! Your inquiry draft is ready — connect this form to your email or backend service.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t hairline py-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-neutral-500">
+      <p>© 2026 MUTHUMANI. ALL RIGHTS RESERVED.</p>
+      <p>SENIOR VIDEO EDITOR • GRAPHIC DESIGNER • 2D &amp; 3D ANIMATOR</p>
+    </div>
+  </footer>
+
+  <!-- Project Preview Modal -->
+  <div id="preview-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4" onclick="closeModal()">
+    <div class="wood-panel max-w-xl w-full rounded-3xl p-6 sm:p-8 relative" onclick="event.stopPropagation()">
+      <button onclick="closeModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full border hairline flex items-center justify-center text-neutral-400 hover:text-amberGlow hover:border-amberGlow">✕</button>
+      <p id="modal-tag" class="font-mono text-[11px] uppercase tracking-widest text-amberGlow"></p>
+      <h3 id="modal-title" class="font-display text-2xl font-semibold mt-2"></h3>
+      <p id="modal-desc" class="text-sm text-neutral-300 leading-relaxed mt-3"></p>
+      <div class="mt-6 pt-4 border-t hairline flex items-center justify-between">
+        <span class="font-mono text-[11px] text-neutral-400">Replace with your live YouTube / Drive / Behance link</span>
+        <button onclick="closeModal()" class="px-4 py-2 rounded-full bg-paper text-obsidian font-display text-xs font-semibold hover:bg-amberGlow transition-colors">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const scrolled = document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      document.getElementById('scroll-progress').style.width = ((scrolled / height) * 100) + '%';
+    });
+
+    // Capabilities Tabs
+    function switchTab(tab) {
+      const isVideo = tab === 'video';
+      document.getElementById('panel-video').classList.toggle('hidden', !isVideo);
+      document.getElementById('panel-design').classList.toggle('hidden', isVideo);
+
+      const activeBtn = isVideo ? document.getElementById('tab-video') : document.getElementById('tab-design');
+      const inactiveBtn = isVideo ? document.getElementById('tab-design') : document.getElementById('tab-video');
+
+      activeBtn.className = 'px-5 py-2 rounded-full text-xs font-display font-semibold bg-amberGlow text-obsidian transition-all';
+      inactiveBtn.className = 'px-5 py-2 rounded-full text-xs font-display font-semibold text-neutral-300 hover:text-paper transition-all';
+    }
+
+    // Filter Selected Work
+    function filterWork(category, btn) {
+      document.querySelectorAll('.work-filter').forEach(b => {
+        b.className = 'work-filter px-4 py-2 rounded-full border hairline text-neutral-300 hover:border-amberGlow';
+      });
+      btn.className = 'work-filter px-4 py-2 rounded-full bg-paper text-obsidian font-semibold';
+
+      document.querySelectorAll('.work-card').forEach(card => {
+        const show = category === 'all' || card.dataset.cat === category;
+        card.classList.toggle('hidden', !show);
+      });
+    }
+
+    // Modal Content Map
+    const modalData = {
+      'showreel': { tag: 'Showreel // 2026', title: 'Muthumani — Creative Showreel', desc: 'A curated montage of cinematic video edits, social media reels, 2D & 3D animations, VFX composites, and brand motion graphics crafted over 6 years in Adobe Creative Cloud.' },
+      'brand-film': { tag: 'Video & Reels', title: 'Cinematic Brand Launch Film', desc: 'Full post-production pipeline including story assembly, sound design, kinetic titles, and color grading in Adobe Premiere Pro & After Effects.' },
+      'reels': { tag: 'Video & Reels', title: 'High-Retention Reels Series', desc: 'Fast-paced 9:16 vertical edits featuring seamless transitions, dynamic captions, and rhythmic pacing designed for social engagement.' },
+      'motion-3d': { tag: '2D/3D & VFX', title: '3D Product Reveal Animation', desc: 'Product promotional sequence combining 3D camera choreography, lighting highlights, and clean VFX integration.' },
+      'posters': { tag: 'Graphic Design', title: 'Promotional Posters & Banners', desc: 'High-impact campaign visuals, event posters, and digital marketing banners created in Adobe Photoshop and Illustrator.' },
+      'manipulation': { tag: 'Graphic Design', title: 'Photoshop Manipulation & Typography', desc: 'Layered photo compositing, custom lettering, and bold creative typography tailored for standout digital and print campaigns.' },
+      'motion-2d': { tag: '2D/3D & VFX', title: 'Animated Social & Brand Pack', desc: 'Custom 2D vector animations and reusable motion graphics assets bringing static brand designs to life.' }
+    };
+
+    function openModal(key) {
+      const data = modalData[key];
+      if (!data) return;
+      document.getElementById('modal-tag').textContent = data.tag;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-desc').textContent = data.desc;
+      document.getElementById('preview-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('preview-modal').classList.add('hidden');
+    }
+
+    function handleInquiry(e) {
+      e.preventDefault();
+      document.getElementById('form-status').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
